@@ -2,6 +2,15 @@
 
 <!-- markdownlint-disable MD024 -->
 
+## [4.1.6](https://github.com/eschaar/vstack/compare/4.1.5...4.1.6) (2026-11-29)
+
+
+### Maintenance
+
+* **ci:** bump the gha-patch-minor group with 2 updates ([92d2a54](https://github.com/eschaar/vstack/commit/92d2a5456a1d17bec876c8ee3bdd5374a0d900bb))
+* **deps:** bump the pip-patch-minor group across 1 directory with 2 updates ([451bb6b](https://github.com/eschaar/vstack/commit/451bb6b7769f6ac885805242d352c872328f6d76))
+* **deps:** bump types-pyyaml from 6.0.12.20261113 to 6.0.12.20261122 ([8c371e3](https://github.com/eschaar/vstack/commit/8c371e3ac0ad713a15e0acc698d090897eb95cdc))
+
 ## [4.1.5](https://github.com/eschaar/vstack/compare/4.1.4...4.1.5) (2026-11-22)
 
 
