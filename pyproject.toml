@@ -5,7 +5,7 @@ description = "VS Code-native AI engineering workflow system for microservices, 
 license = "MIT"
 readme = "README-pypi.md"
 requires-python = ">=3.11"
-dependencies = ["pyyaml>=6.0.3"]
+dependencies = ["pyyaml>=6.0.4"]
 keywords = [
     "github-copilot",
     "vscode",
@@ -83,7 +83,7 @@ pytest-cov = ">=7.1.0"
 ruff = ">=0.17.6"
 mypy = ">=2.4.1"
 pre-commit = ">=4.7.0"
-tox = ">=4.67.15"
+tox = ">=4.67.16"
 types-PyYAML = ">=6.0.12.20261122"
 
 
