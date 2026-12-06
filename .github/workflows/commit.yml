@@ -44,7 +44,7 @@ jobs:
 
       - name: Validate commits with commit-check
         if: github.event_name == 'push'
-        uses: commit-check/commit-check-action@b42dca628bf1212c292cfb18a13dcf9bef2ce6e2
+        uses: commit-check/commit-check-action@f3e6e36243a52a4aff049d37212705bcde938cf4
         with:
           # Commit and branch policy is read from cchk.toml in repo root.
           message: true
@@ -56,7 +56,7 @@ jobs:
 
       - name: Validate commit messages with commit-check
         if: github.event_name == 'pull_request'
-        uses: commit-check/commit-check-action@b42dca628bf1212c292cfb18a13dcf9bef2ce6e2
+        uses: commit-check/commit-check-action@f3e6e36243a52a4aff049d37212705bcde938cf4
         with:
           # On PR events, validate commit messages only (branch refs are pull/*).
           message: true
